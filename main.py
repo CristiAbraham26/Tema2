@@ -17,9 +17,7 @@ if __name__ == '__main__':
 
     notamaxima=max(note)
     notaminima=min(note)
-
-    print(notamaxima)
-    print(notaminima)
+    print(" ")
 
 for i in range(len(elevi)):
     nume_elev = elevi[i]
